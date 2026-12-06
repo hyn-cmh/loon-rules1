@@ -6,6 +6,8 @@
 
 - Muse 規則：`rules/Muse.list`
 - 訂閱位址（raw）：https://raw.githubusercontent.com/hyn-cmh/loon-rules1/main/rules/Muse.list
+- Pixiv 规则：`rules/pixiv.list`
+- 订阅地址（raw）：https://raw.githubusercontent.com/hyn-cmh/loon-rules1/main/rules/pixiv.list
 
 ## 方法一：在 Loon 內新增遠端規則（推薦）
 
@@ -20,6 +22,12 @@
 
 ```
 https://raw.githubusercontent.com/hyn-cmh/loon-rules1/main/rules/Muse.list, policy=PROXY, tag=Muse, enabled=true
+```
+
+Pixiv（policy 建议选日本出口的策略组）：
+
+```
+https://raw.githubusercontent.com/hyn-cmh/loon-rules1/main/rules/pixiv.list, policy=PROXY, tag=Pixiv, enabled=true
 ```
 
 ## 注意
